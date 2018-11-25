@@ -23,7 +23,8 @@ As soon as a controller reaches the "empty" battery level, a notification will b
 When you click anywhere on this message (except on the button), it will reappear within a few seconds until the battery level returns to a better state. If you want to stop this, click on the "Shut up!" button.
 
 In the right click menu of the systray icon you can find options to start the program with windows and to check if there is a newer version available on startup.  
-![context menu](https://i.imgur.com/Q1A9g5l.png)
+![context menu](https://i.imgur.com/Q1A9g5l.png)  
+When you enable the new version check, it will try to load a small (XML) file every time it starts that contains the version number of the current release and a link back to the github page. That file looks like [this](https://github.com/NiyaShy/XB1ControllerBatteryIndicator/blob/master/current_version.xml) and is currently hosted on webspace located in Germany. 
 
 # Version history
 **v1.2.0**  
