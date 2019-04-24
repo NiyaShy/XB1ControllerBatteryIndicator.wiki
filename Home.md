@@ -27,9 +27,9 @@ In the right click menu of the systray icon you can find options to start the pr
 When you enable the new version check, it will try to load a small (XML) file every time it starts that contains the version number of the current release and a link back to the github page. That file looks like [this](https://github.com/NiyaShy/XB1ControllerBatteryIndicator/blob/master/current_version.xml) and is currently hosted on webspace located in Germany. 
 
 # Version history
-**v1.3.0**
-NEW support for changing the language
-NEW option for an additional notification sound on top of the toast
+**v1.3.0**  
+NEW support for changing the language  
+NEW option for an additional notification sound on top of the toast  
 CHANGE higher-res icons for better looks on 4k screens
 
 **v1.2.0**  
