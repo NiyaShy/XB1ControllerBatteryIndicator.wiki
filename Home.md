@@ -27,6 +27,10 @@ In the right click menu of the systray icon you can find options to start the pr
 When you enable the new version check, it will try to load a small (XML) file every time it starts that contains the version number of the current release and a link back to the github page. That file looks like [this](https://github.com/NiyaShy/XB1ControllerBatteryIndicator/blob/master/current_version.xml) and is currently hosted on webspace located in Germany. 
 
 # Version history
+**v1.3.1**  
+NEW automatic switching to inverted (black) icons when used on Win10 1903s new light theme  
+FIX update check was not properly called on start
+
 **v1.3.0**  
 NEW support for changing the language  
 NEW option for an additional notification sound on top of the toast  
