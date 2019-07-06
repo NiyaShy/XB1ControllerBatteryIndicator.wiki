@@ -27,32 +27,32 @@ In the right click menu of the systray icon you can find options to start the pr
 When you enable the new version check, it will try to load a small (XML) file every time it starts that contains the version number of the current release and a link back to the github page. That file looks like [this](https://github.com/NiyaShy/XB1ControllerBatteryIndicator/blob/master/current_version.xml) and is currently hosted on webspace located in Germany. 
 
 # Version history
-**v1.3.1**  
+**v1.3.1** (2019-06)  
 NEW automatic switching to inverted (black) icons when used on Win10 1903s new light theme  
 FIX update check was not properly called on start
 
-**v1.3.0**  
+**v1.3.0** (2019-04)  
 NEW support for changing the language  
 NEW option for an additional notification sound on top of the toast  
 CHANGE higher-res icons for better looks on 4k screens
 
-**v1.2.0**  
+**v1.2.0** (2018-01)  
 NEW option to auto-start with windows  
 NEW option to check for a new version on startup  
 CHANGE rewrote the toast system to properly use it the way microsoft intended it  
 
-**v1.1.0**  
+**v1.1.0** (2017-11)  
 NEW Multi-controller support, the systray icon cycles through them every 5 seconds  
 CHANGE switched the notification from the "old" balloon system to the newer toast system introduced with Windows 8  
 BUG Windows 10 1709 broke the toast notification  
 
-**v1.0.2**  
+**v1.0.2** (2017-04)  
 NEW Polling interval reduced from 10 to 1 second  
 FIX notification vanishes again when battery returns to a good level  
 CHANGE several small adjustments suggested by users on reddit  
 
-**v1.0.1**  
+**v1.0.1** (2017-04)  
 NEW Added notification when battery drops to low.  
 
 **v1.0.0**  
-Original code forked from SploinkyNL
+Original code forked from SpoinkyNL
