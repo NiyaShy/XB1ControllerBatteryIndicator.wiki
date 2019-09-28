@@ -7,7 +7,7 @@ After you start the program you will not see any window. It just resides in what
 ![Systray icon with no controller detected](https://i.imgur.com/BHgMIHa.png)  
 Depending on if a controller was found, the icon will change. What you see in the screenshot above is the default state with no found controller.  
 As soon as a controller was detected, one of the following states will be shown:
-* ![controller 1 found but no battery data yet](https://i.imgur.com/4uNoo5g.jpg) Controller 1 was found, but no battery data yet. It can take up to a minute for battery level to get displayed.
+* ![controller 1 found but no battery data yet](https://i.imgur.com/4uNoo5g.jpg) Controller 1 was found, but no battery data yet. It can take up to a minute for battery level to get displayed. Try pressing any button ;)
 * ![controller 1 full battery](https://i.imgur.com/pmFlqZ5.jpg) Controller 1 with full battery
 * ![controller 2 medium battery](https://i.imgur.com/jSRxWmO.jpg) Controller 2 with medium battery
 * ![controller 3 low battery](https://i.imgur.com/rxvTY4s.jpg) Controller 3 with low battery
