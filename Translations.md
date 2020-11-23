@@ -15,3 +15,4 @@ This page will mostly be for me to keep track of who submitted a translation sin
 * Russian (ru) - https://github.com/RogerUP13
 * Spanish (es) - https://github.com/lgvaioli
 * Turkish (tr) - https://www.reddit.com/user/Ethadien
+* Ukrainian (uk-ua) - https://github.com/vtkachenko
