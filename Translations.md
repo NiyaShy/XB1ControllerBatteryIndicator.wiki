@@ -8,6 +8,7 @@ This page will mostly be for me to keep track of who submitted a translation sin
 * English (en) - https://github.com/NiyaShy
 * French (fr) - https://github.com/Drumaster78
 * German (de) - https://github.com/NiyaShy
+* Hungarian (hu) - https://github.com/Tuyeee
 * Italian (it) - https://github.com/Kuzunkhaa
 * Korean (ko) https://github.com/gongwonchong
 * Polish (pl) - https://github.com/rybomir
