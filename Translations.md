@@ -15,5 +15,6 @@ This page will mostly be for me to keep track of who submitted a translation sin
 * Portuguese - Brazil (pt-br) - https://github.com/iury
 * Russian (ru) - https://github.com/RogerUP13
 * Spanish (es) - https://github.com/lgvaioli
-* Turkish (tr) - https://www.reddit.com/user/Ethadien
+* Swedish (sv) - https://github.com/zeular
+* Turkish (tr) - https://github.com/BurakCD
 * Ukrainian (uk-ua) - https://github.com/vtkachenko
