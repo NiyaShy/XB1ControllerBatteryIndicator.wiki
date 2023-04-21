@@ -10,6 +10,7 @@ This page will mostly be for me to keep track of who submitted a translation sin
 * German (de) - https://github.com/NiyaShy
 * Hungarian (hu) - https://github.com/Tuyeee
 * Italian (it) - https://github.com/Kuzunkhaa
+* Japanese (ja) - https://github.com/songmin9813
 * Korean (ko) https://github.com/gongwonchong
 * Polish (pl) - https://github.com/rybomir
 * Portuguese - Brazil (pt-br) - https://github.com/iury
